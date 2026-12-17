@@ -108,3 +108,11 @@ cv:
         details: Chinese (native), English (fluent), Japanese (basic)
       - label: Interests
         details: Long-distance running, orienteering
+
+design:
+  theme: classic
+  header:
+    space_below_name: 0.5cm
+    space_below_connections: 0.5cm
+  sections:
+    space_between_regular_entries: 0.65em
