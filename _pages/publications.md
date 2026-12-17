@@ -18,3 +18,5 @@ nav_order: 1
 {% bibliography %}
 
 </div>
+
+<script defer src="{{ '/assets/js/pending-publication-links.js' | relative_url }}"></script>
