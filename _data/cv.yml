@@ -50,6 +50,7 @@ cv:
         journal: International Conference on Learning Representations (ICLR)
         publisher: International Conference on Learning Representations (ICLR)
         date: 2027
+        url: https://arxiv.org/abs/2612.31382
       - title: Overcoming the Incentive Collapse Paradox
         authors:
           - Qichuan Yin
